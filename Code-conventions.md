@@ -1,9 +1,9 @@
 ## Variables
 - use CamelCasing for variables.
 ### Examples
-- ExamplePlayerController
-- MaxHealthPoints
-- EndOfFile
+1. ExamplePlayerController
+2. MaxHealthPoints
+3. EndOfFile
 
 - Use nouns for variable names: Variable names should be clear and descriptive because they represent a specific thing or state. Use a noun when naming them except when the variable is of the type bool (see below).
 
