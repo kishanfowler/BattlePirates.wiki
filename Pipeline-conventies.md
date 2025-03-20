@@ -4,7 +4,7 @@
 
 ## concept van de artpiece maken.
 
-- Thumnailing
+- Thumbnailing
 
 - Feedback vragen aan art lead.
 
