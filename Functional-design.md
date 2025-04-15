@@ -7,7 +7,14 @@
 Je kan aanvallen door op een punt in de grid te klikken. Dit grid item veranderd van sprite. OnHit rood kruis. OnMiss een gat door de kaart.
 
 ### Special attack
-Aan het begin van de game word er een scherm laten zien aan de speler waar deze uit 1 van 3 kapiteinen kan kiezen en deze hebben allemaal een special ability. Deze abilities zijn (insert here). De ability kan maar 1 keer per game gebruikt worden.
+Wanneer de speler op start heeft gedrukt op het beginscherm, gaat de speler naar de preparation fase, waar als eerste de speler een kapitein mag kiezen. 
+Deze kapitein heeft dan een speciale aanval of techniek die gebruikt kan worden tijdens de speel fase van het spel, om zo een voorsprong of bescherming te krijgen tijdens het spelen.
+De kapiteins hebben elk hun eigen speciale aanval of techniek die eens per spel gebruikt kan worden.
+De speciale aanvallen/technieken zijn onder andere:
+- Een aanval in de vorm van een + waarbij 5 tegels tegelijkertijd worden geraakt.
+- Een techniek waarbij de speler mist kan plaatsen op zijn eigen speelbord, om zo een 3 bij 3 vlak te verstoppen voor de tegenstander. De tegenstander kan hier nog wel in aanvallen, maar kan niet zien of hij raak schiet.
+- Een techniek waarbij de speler de vliegende hollander als 6de ship bij zijn vloot krijgt. De vliegende hollander telt niet mee met het aantal schepen dat vernietigd moet worden.
+- Een techniek waarbij de speler een munt op gooit. Als de munt op kop land, word een schip van de tegenstander geraakt en bij munt word een schip van de speler geraakt.
 
 ## Win-Lose
 Wanneer je alle schepen van de tegenstande zinkt, win je. Als je eigen schepen worden gezonken, dan verlies je. Hierna kan je terug naar main menu om een nieuw potje te starten.
