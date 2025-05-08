@@ -31,14 +31,31 @@ We use the unity built-in performance analyser.
 
 The mechanics of the game are:
 - Attacking.
-- Special attacks.
+- Special abilities.
 - Choosing a character.
 - Placing and rotating ships.
--
+- Grid System.
+- Win/Lose system.
+- AI Opponent.
+- UI
 
-## 3.1 Attacks
+## 3.1 Attacking
 
 for the attacks a turn system is needed. This turn system has a timer of 60 seconds. after the timer is up the turn has to be passed from player to AI and back. you do this by changing the gamestate in the GameManager to AITurn or PlayerTurn.
 
-## 3.2 Special Attacks
+## 3.2 Special Abilities
+
+### 3.2.1 Cross attack
+
+An attack in the shape of a + where you hit 5 tiles at the same.
+
+### 3.2.2 Fog cloud:
+An ability where the player can place a cloud of fog on their own field. This will hide a 3 by 3 area from the opponent. The oppoent can still attack inside the cloud but does not get information. The cloud stays for 2 turns ending on your own 3rd turn after initial placement.
+
+### 3.2.3 Ghost ship:
+An ability where the player can place a fake 6th ship. This ship doesnt count toward the total ships that need to sink to win but causes confusion in the opponent.
+
+### 3.2.4 Coin Flip:
+An attack where the player flips a coin. If it lands on heads, the player attacks a random opponent ship. If tails their own ship gets attacked.
+
 
