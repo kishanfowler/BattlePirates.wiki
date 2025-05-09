@@ -32,30 +32,50 @@ We use the unity built-in performance analyser.
 The mechanics of the game are:
 - Attacking.
 - Special abilities.
-- Choosing a character.
-- Placing and rotating ships.
-- Grid System.
 - Win/Lose system.
+- Grid System.
+- Placing and rotating ships.
 - AI Opponent.
 - UI
+- Choosing a character and ability.
 
 ## 3.1 Attacking
 
-for the attacks a turn system is needed. This turn system has a timer of 60 seconds. after the timer is up the turn has to be passed from player to AI and back. you do this by changing the gamestate in the GameManager to AITurn or PlayerTurn.
+for the attacks a turn system is needed. This turn system has a timer of 60 seconds. after the timer is up the turn has to be passed from player to AI and back. you do this by changing the gamestate in the GameManager to AITurn or PlayerTurn. The turn system will be implemented in the `GameManager` class.
+The normal attack should be written as a function whic is accessible by the player as well as the AI. It should be written in the `AttackManager` class.
 
 ## 3.2 Special Abilities
 
+For the special abilities we have an `AttackManager` class. In this class we define the abilities in seperate functions. these functions can be called by the UI button corresponding to the special ability.
+
 ### 3.2.1 Cross attack
 
-An attack in the shape of a + where you hit 5 tiles at the same.
+An attack in the shape of a + where you hit 5 tiles at the same time. 
 
 ### 3.2.2 Fog cloud:
-An ability where the player can place a cloud of fog on their own field. This will hide a 3 by 3 area from the opponent. The oppoent can still attack inside the cloud but does not get information. The cloud stays for 2 turns ending on your own 3rd turn after initial placement.
+An ability where the player can place a cloud of fog on their own field. This will hide a 3 by 3 area from the opponent. The oppoent can still attack inside the cloud but does not get information. The cloud stays for 2 turns ending on your own 3rd turn after initial placement. This cloud spawns in and can be moved by the player ONCE initially before it is placed.
 
 ### 3.2.3 Ghost ship:
-An ability where the player can place a fake 6th ship. This ship doesnt count toward the total ships that need to sink to win but causes confusion in the opponent.
+An ability where the player can place a fake 6th ship. This ship doesnt count toward the total ships that need to sink to win but causes confusion in the opponent. This ship function the same way every other ship does.
 
 ### 3.2.4 Coin Flip:
-An attack where the player flips a coin. If it lands on heads, the player attacks a random opponent ship. If tails their own ship gets attacked.
+An attack where the player flips a coin. If it lands on heads, the player attacks a random opponent ship. If tails their own ship gets attacked. This attack should get a random ship, this can be gotten with the `ShipManager` class list `PlayerShips.`
+
+## 3.3 Win/Lose
+After the player destroys all enemy ships the player wins and vice versa. This will be tracked by the `GameManager` and `ShipManger` classes.
+
+## 3.4 Grid System
+The grid system will have a class `GridManager` where the pplacement of the grid itself will be generated. The `GridManager` class has an offset x and y variable for placing the grid where you want. The grid tile checks if theres a ship on top of the grid item.
+
+### 3.4.1 Placement system
+The placement system consists of the `PlacementManager` and `ShipPlacer` classes. The `PlacementManager` allows the player to move the ship when the `left mouse button` is pressed and held and rotate when `left mouse button` is clicked. The `ShipPlacer` class gets the grid tile under it with the `GetTileAtPosition()` function in the `Gridmanager` class and then places the ship on the tile. Because the ships lengths vary, the placement should be in the middle of the ship. To calculate the middle but still have it snap to the grid we use the formula `Clamp((ShipLength/2-1), 1, 3)`.
+
+## 3.5 AI
+The AI will have its own class named `AIManager`. In this class the ai chooses a random ability to use, a random character to use and places ships randomly. When its the AI's turn it chooses a random spot to attack. After it hits something it will search in a + pattern around that spot. After it hits something again, it will search in a line from the grid item it hit.
 
 
+## 3.6 UI
+The UI will be made with the UI builder thats built in to unity.
+
+## 3.7 Choosing a character and ability
+When loading into the game a screen pops up where you can choose the character you want. This is done in the `CharacterManager`. After the player confirms, the screen switches to the ability select screen. Each ability has a button to choose it. After confirming the `GameManager` keeps the ability and sets it as the correct one in the UI. 
