@@ -4,7 +4,6 @@
 3. Game Mechanics
 4. Build Creation
 5. Resource Management
-6. Tool Instructions
 
 
 
@@ -79,3 +78,13 @@ The UI will be made with the UI builder thats built in to unity.
 
 ## 3.7 Choosing a character and ability
 When loading into the game a screen pops up where you can choose the character you want. This is done in the `CharacterManager`. After the player confirms, the screen switches to the ability select screen. Each ability has a button to choose it. After confirming the `GameManager` keeps the ability and sets it as the correct one in the UI. 
+
+# 4. Build Creation
+Builds will be made at the end of every day to see how the game functions.
+
+# 5. Resource Management
+When creating a new C# script put it in the `assets/scripts` folder.
+
+When importing art put it in the `assets/art/'art-asset'` folder.
+
+For everything else put it in the `assets/'asset-type'` folders.
