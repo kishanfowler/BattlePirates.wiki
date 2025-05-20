@@ -72,6 +72,14 @@ The placement system consists of the `PlacementManager` and `ShipPlacer` classes
 ## 3.5 AI
 The AI will have its own class named `AIManager`. In this class the ai chooses a random ability to use, a random character to use and places ships randomly. When its the AI's turn it chooses a random spot to attack. After it hits something it will search in a + pattern around that spot. After it hits something again, it will search in a line from the grid item it hit.
 
+### 3.5.1 AIManager
+In the AIManager, the AI has a lot of variables that it uses to be able to place the ships correctly, attack the correct grid coördinates, select a powerup with the correct character, use the chosen powerup and check if it lost or not. This script makes use of: 
+- PlacementManager
+- GridManager
+- GameManager
+- ShipManager
+The PlacementManager is used for the placement of the AI ships, as is the GridManager and ShipManager. The GameManager is mainly used to check if it is the AI's turn or not.
+When the PlayingPhase scene starts, the AIManager first checks if it already has a chosen powerup, if not it randomly selects one. Then it initializes the ships by placing them within the borders of its grid, without overlap and places the ghostship if it has chosen that powerup. When all ships are placed, their SpriteRenderer and BoxCollider are turned off and the shots are initialized. Here it clears a list of shootable targets, aka the players grid tiles from a previous game, and reassigns the newly generated grid tiles as shootable targets. Then it waits for the turn time to run out or for the player to shoot, after which the AI will attack a random tile on the players grid and will continue attacking after it hits a player's ship. If it misses, its turn ends and sets the gamestate to be playerturn. 
 
 ## 3.6 UI
 The UI will be made with the UI builder thats built in to unity.
