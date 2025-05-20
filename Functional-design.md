@@ -23,7 +23,7 @@ Wanneer je alle schepen van de tegenstande zinkt, win je. Als je eigen schepen w
 De grid word tijdens een loading screen ingeladen. Deze grid is in te stellen met een x en y waarde. De boten worden geplaatst op deze grid. De grid checkt of de schepen er op staan en of deze geraakt kunnen worden.
 
 ## AI
-De AI in dit spel neemt de rol van de tegenstander en kan net als de speler een kapitein kiezen, schepen plaatsen, schieten wanneer het zijn beurt is en de power-up gebruiken.
+De AI in dit spel neemt de rol van de tegenstander en kan net als de speler een kapitein kiezen, schepen plaatsen, schieten wanneer het zijn beurt is en de power-up gebruiken. De AI tegenstander zijn veld staan aan de rechter kant, waar jij als speler ook aanvalt.
 
 ## UI
 De ui bestaat uit het main menu, waar je kan kiezen om de game af te sluiten en de game starten. Hierna ga je naar het preparatie scherm. In het preparatie scherm krijg je een popup voor welke kapitein je wilt kiezen. Daarna ga je door naar het speelveld om je schepen te plaatsen. De schepen plaats je met een click and drag systeem. Nadat je de schepen geplaatst hebt druk je "confirm" nu kom je bij het spel. In het spel is er een timer, een hint knop, een aanvalsknop, een settings knop, de scheepsklasse van de tegenstander en een plaatje van de kapitein wat dient als uitleg over de special ability en ook als knom om deze te gebruiken. Na afloop is er een victory of defeat scherm en een play again knop.
