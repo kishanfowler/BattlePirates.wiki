@@ -78,6 +78,7 @@ In the AIManager, the AI has a lot of variables that it uses to be able to place
 - GridManager
 - GameManager
 - ShipManager
+
 The PlacementManager is used for the placement of the AI ships, as is the GridManager and ShipManager. The GameManager is mainly used to check if it is the AI's turn or not.
 When the PlayingPhase scene starts, the AIManager first checks if it already has a chosen powerup, if not it randomly selects one. Then it initializes the ships by placing them within the borders of its grid, without overlap and places the ghostship if it has chosen that powerup. When all ships are placed, their SpriteRenderer and BoxCollider are turned off and the shots are initialized. Here it clears a list of shootable targets, aka the players grid tiles from a previous game, and reassigns the newly generated grid tiles as shootable targets. Then it waits for the turn time to run out or for the player to shoot, after which the AI will attack a random tile on the players grid and will continue attacking after it hits a player's ship. If it misses, its turn ends and sets the gamestate to be playerturn. 
 
