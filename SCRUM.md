@@ -18,6 +18,8 @@ Kishan: sprint retrospective houden over sprint 3 en vanuit daar een sprint refi
 
 - AI: Mist een check on hit dat hij nog een keer aanvalt in we buurt van wat hij al heeft geraakt.
 
+hieruit zijn userstories 1, 2 en 3 gekomen
+
 #### Wat is er goed gegaan?
 
 - Ability implementatie: Deze werkt goed voor beide partijen.
