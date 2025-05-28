@@ -1,0 +1,51 @@
+# Stand ups
+
+### 28-05-2025
+Brendan: sprint retrospective houden over sprint 3 en vanuit daar een sprint refinement houden van deze sprint en daaruit nieuwe userstories aanmaken.
+Kishan: sprint retrospective houden over sprint 3 en vanuit daar een sprint refinement houden van deze sprint en daaruit nieuwe userstories aanmaken.
+
+
+
+# Restrospective
+
+### De game zelf
+
+#### Wat is er fout gegaan?
+
+- Placement: De schepen snappen naar achteren als je ze op de grid zet. Het grootste schip pakt niet correct de tiles voor de speler. 
+
+- Attacking: De correcte tile aanklikken werkt buggy, je moet nu rechts onderin de tile klikken om deze te kiezen.
+
+- AI: Mist een check on hit dat hij nog een keer aanvalt in we buurt van wat hij al heeft geraakt.
+
+#### Wat is er goed gegaan?
+
+- Ability implementatie: Deze werkt goed voor beide partijen.
+
+- AI: Deze doet exact wat hij moet doen.
+
+- De rest van de game werkt naar behoren.
+
+### Het process
+
+#### Wat ging er goed?
+
+- Pair Programming: we hebben in sprint 3 veel samen gewerkt om de bugs te fixen, dit ging beter dan eerdere sprints.
+
+- Communicatie tussen developers: We hebben samen veel afgestemd met elkaar en constante updates geleverd. Ook hebben we elkaar feedback gegeven waar nodig.
+
+- Aanwezigheid: We zijn alijd op tijd op school geweest en hebben geen enkele dag gemist deze sprint.
+
+#### Wat ging er minder goed?
+
+- Communicatie over discord: We hebben een server op discord waar onenigheden ontstonden. Ook werd er niet duidelijk gecommuniceerd over de afwezigheid.
+
+- Snelheid van geleverde assets en code: Wij als team kwamen in tijdsnood omdat we niet snel genoeg waren met leveren van een product.
+
+#### Wat ging er fout?
+
+- Communicatie naar artists: We hebben in het team eigenlijk 2 teams gehad, developers en artists. Hierdoor ontstond een rift tussen het team. Er zijn hier ook een paar akkefietjes geweest waardoor het team leed. Hieruit ontstond 1 groot conflict waardoor de groep in drieën is gesplitst.
+
+#### Wat gaan we verbeteren?
+
+- Communicatie via discord: Duidelijker aangeven wat er bedoeld wordt.
