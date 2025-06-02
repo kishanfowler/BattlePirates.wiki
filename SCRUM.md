@@ -4,6 +4,8 @@
 Brendan: sprint retrospective houden over sprint 3 en vanuit daar een sprint refinement houden van deze sprint en daaruit nieuwe userstories aanmaken.
 Kishan: sprint retrospective houden over sprint 3 en vanuit daar een sprint refinement houden van deze sprint en daaruit nieuwe userstories aanmaken.
 
+### 02-06-2025
+Brendan: Beginnen met refactoren code van AIManager, Userstory 3
 
 
 # Restrospective
