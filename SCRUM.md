@@ -2,6 +2,7 @@
 
 ### 28-05-2025
 Brendan: sprint retrospective houden over sprint 3 en vanuit daar een sprint refinement houden van deze sprint en daaruit nieuwe userstories aanmaken.
+
 Kishan: sprint retrospective houden over sprint 3 en vanuit daar een sprint refinement houden van deze sprint en daaruit nieuwe userstories aanmaken.
 
 ### 02-06-2025
