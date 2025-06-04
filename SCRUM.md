@@ -9,9 +9,14 @@ Kishan: sprint retrospective houden over sprint 3 en vanuit daar een sprint refi
 Brendan: Beginnen met refactoren code van AIManager, Userstory 3
 
 ### 03-06-2025
-Brendan:
+Brendan: verder met refactoren van AIManager, Userstory3
 
 Kishan: Beginnen met refactoren code van de PlacementManager, Userstory 1
+
+### 04-06-2025
+Brendan:
+
+Kishan: Verder met refactoren van de PlacementManager, UserStory 1, Gisteren heb ik ook de placement bug uit de PlacementManager gehaald, Userstory 11
 
 # Restrospective
 
