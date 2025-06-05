@@ -19,7 +19,7 @@ Brendan: Verder met Huntmode van AI, Userstory 10
 Kishan: Verder met refactoren van de PlacementManager, UserStory 1, Gisteren heb ik ook de placement bug uit de PlacementManager gehaald, Userstory 11
 
 ### 05-06-2025
-Brendan: verder met de AI hunt mode
+Brendan: verder met de AI hunt mode, Userstory 10
 
 Kishan: de Userstories afgaan om er op aan te vullen en dan bezig met userstory 7
 
