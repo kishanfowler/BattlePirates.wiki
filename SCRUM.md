@@ -23,6 +23,11 @@ Brendan: verder met de AI hunt mode, Userstory 10
 
 Kishan: de Userstories afgaan om er op aan te vullen en dan bezig met userstory 7
 
+### 06-06-2025
+Brendan: bezig met muziek en geluid, userstory 6
+
+Kishan: verder met een bug die ik gevonden heb en dan voor de ai ervoor zorgen dat de schepen oom gehighlight worden, userstory 7
+
 # Restrospective
 
 ### De game zelf
