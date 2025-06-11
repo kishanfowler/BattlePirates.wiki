@@ -1,6 +1,6 @@
 # Wat ging er goed?
 
-- Communicatie tussen mij en brendan.
+- Communicatie tussen mij en Brendan.
 
 - Aanwezigheid
 
@@ -22,4 +22,4 @@
 
 - Focus, ervoor zorgen dat er minder afleidingen om me heen zijn en de afleidingen meer negeren
 
-- Code, meer naenken over de basis dingen die ik nodig heb in plaats van meteen doen.
+- Code, meer nadenken over de basis dingen die ik nodig heb in plaats van meteen doen.
