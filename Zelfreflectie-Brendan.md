@@ -1,4 +1,3 @@
-# Zelfreflectie Brendan
 
 ## Wat ging goed?
 - Ik heb goed kunnen focussen op mijn eigen werk
