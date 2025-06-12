@@ -61,7 +61,7 @@ hieruit zijn userstories 1, 2 en 3 gekomen
 
 - Ability implementatie: Deze werkt goed voor beide partijen.
 
-- AI: Deze doet exact wat hij moet doen.
+- AI: Deze doet exact wat hij kan doen.
 
 - De rest van de game werkt naar behoren.
 
