@@ -26,9 +26,24 @@ Kishan: de Userstories afgaan om er op aan te vullen en dan bezig met userstory 
 ### 06-06-2025
 Brendan: bezig met muziek en geluid, userstory 6
 
-Kishan: verder met een bug die ik gevonden heb en dan voor de ai ervoor zorgen dat de schepen oom gehighlight worden, userstory 7
+Kishan: verder met een bug die ik gevonden heb en dan voor de ai ervoor zorgen dat de schepen om gehighlight worden, userstory 7
 
-# Restrospective
+### 10-06-2025
+Brendan: Begonnen met pop-up maken voor uitleg hoe je het schip kan laten draaien voor het plaatsen in de preparatie fase
+
+Kishan: Verder met highlighten van schepen na verwoesting
+
+### 11-06-2025
+Brendan: afmaken pop-up voor uitleg draaien schepen
+
+Kishan: Afmaken laatste paar bugs bij plaatsen van schepen in de preparatie fase
+
+### 12-06-2025
+Brendan: Presentatie maken voor CGI van vrijdag
+
+Kishan: Presentatie maken voor CGI van vrijdag
+
+# Retrospective
 
 ### De game zelf
 
@@ -50,7 +65,7 @@ hieruit zijn userstories 1, 2 en 3 gekomen
 
 - De rest van de game werkt naar behoren.
 
-### Het process
+### Het proces
 
 #### Wat ging er goed?
 
@@ -58,7 +73,7 @@ hieruit zijn userstories 1, 2 en 3 gekomen
 
 - Communicatie tussen developers: We hebben samen veel afgestemd met elkaar en constante updates geleverd. Ook hebben we elkaar feedback gegeven waar nodig.
 
-- Aanwezigheid: We zijn alijd op tijd op school geweest en hebben geen enkele dag gemist deze sprint.
+- Aanwezigheid: We zijn altijd op tijd op school geweest en hebben geen enkele dag gemist deze sprint.
 
 #### Wat ging er minder goed?
 
